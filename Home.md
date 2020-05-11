@@ -1,4 +1,3 @@
-# PokéMate Wiki
 This application was built as part of the lecture Advanced Software Engineering at the University of Zurich.
 
 ## Goal of the Project
